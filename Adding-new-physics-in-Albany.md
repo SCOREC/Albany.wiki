@@ -2,6 +2,7 @@ This will be the instruction on adding new physics(problems) into ALbany. It cou
 Albany/src/problems/Albany_ProblemFactory.cpp, add TDM (2 places)
 Albany/CMakeList.txt (1 place)
 Albany/src/CMakeList.txt (2 places)
+Albany/src/{ProjectName}/CMakeList.txt
 modify correct config file to include project tdm
 
 
