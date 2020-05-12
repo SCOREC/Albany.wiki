@@ -28,4 +28,4 @@ For more information, please contact:
 
 Justin Clough (USC): justin.clough1@gmail.com
 
-Ruixiong Hu (RPI) :hur3@rpi.edu
+Ruixiong Hu (RPI): hur3@rpi.edu
