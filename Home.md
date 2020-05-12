@@ -8,8 +8,11 @@ The corresponding source code could be found in /Albany/src/TDM and **[/Albany/s
 
 To learn more about the physics and formulations of the 3D manufacturing project, please refer to:
 
-[3D Manufacturing Formulation](https://drive.google.com/file/d/1comfMcvXyr8QRDIJwzj5DX5CjtE5rY0o/view?usp=sharing)  
-[Laser Processing Formulation](https://drive.google.com/file/d/1rRzG2mDLf0HLKlYRAwdCiCLfOJeMrWYj/view?usp=sharing)
+[3D Manufacturing Formulation](https://drive.google.com/file/d/1comfMcvXyr8QRDIJwzj5DX5CjtE5rY0o/view?usp=sharing)
+
+To learn more about the simulation and results of the 3D manufacturing project, please refer to:
+  
+[Laser Processing Publication](https://drive.google.com/file/d/1rRzG2mDLf0HLKlYRAwdCiCLfOJeMrWYj/view?usp=sharing)
 
 To learn more about the formulations of the **[USC]** project, please refer to:
 
