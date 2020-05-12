@@ -40,7 +40,9 @@ If not, please use module avail or contact the system administrator for more inf
 
 Copy content in [do-cmake-albany.sh](https://github.com/RuixiongHu/Bash-cmake-sripcts/blob/master/do-cmake-albany-master.sh) into the shell script just created.
 
-Exp: Please modify the path to find the correct Trilinos in line `export TRILINOS_INSTALL_DIR=/lore/hur3/Trilinos/install`. This default Trilinos install will be kept and updated but could be modified to your own Trilinos if you prefer. Install instruction for Trilinos could be found at [Building Trilinos manually on Linux machine](https://github.com/SCOREC/Albany/wiki/Building-Trilinos-with-SCOREC-manually-on-Linux-machine).
+Exp: Please modify the path to find the correct Trilinos in line 
+`export TRILINOS_INSTALL_DIR=/lore/hur3/Trilinos/install`.  
+This default Trilinos install will be kept and updated but could be modified to your own Trilinos if you prefer. Install instruction for Trilinos could be found at [Building Trilinos manually on Linux machine](https://github.com/SCOREC/Albany/wiki/Building-Trilinos-with-SCOREC-manually-on-Linux-machine).
 
 ## Reinitializing build directory
 `rm -r /Albany/build`
