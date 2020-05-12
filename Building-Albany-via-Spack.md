@@ -1,0 +1,1 @@
+These are build instructions for building Albany on any Linux type of machine via spack. 
