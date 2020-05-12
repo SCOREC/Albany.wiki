@@ -23,3 +23,9 @@ More pointers to related information:
 [RPI SCOREC core repo](https://github.com/SCOREC/core)
 
 **[USC group repo:]**
+
+For more information, please contact:
+
+Justin Clough (USC): justin.clough1@gmail.com
+
+Ruixiong Hu (RPI) :hur3@rpi.edu
