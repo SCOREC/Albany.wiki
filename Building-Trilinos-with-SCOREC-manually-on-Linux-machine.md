@@ -39,12 +39,12 @@ Exp:
 3. Please check the correct TPL source directories and their correcponding name. Macro directory could be retrieved from `module show [TPLName]`
 
 ## Creating copy of SCOREC core repo
-`cd /[PathToTrilinos]/Trilinos`  
+`cd /[PathToTrilinos]/`  
 `git clone https://github.com/SCOREC/core.git SCOREC`  
 Note that the pumi repo has to be named as SCOREC
 
 ## Cmake and make
-    cd /[PathToTrilinos]/Trilinos
+    cd /[PathToTrilinos]/
     mkdir build
     mkdir install
     cd build
