@@ -25,6 +25,8 @@ More pointers to related information:
 [RPI SCOREC core repo](https://github.com/SCOREC/core)  
 [USC High Speed Panel Modeling Repo](https://github.com/OberaiGroup/high_speed_panel)
 
+For code related problems, we prefer users to initialize a issue so that we could address the problem promptly.
+
 For more information, please contact:
 
 Justin Clough (USC): justin.clough1 {at} gmail [dot] com  
