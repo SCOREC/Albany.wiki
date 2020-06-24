@@ -3,8 +3,9 @@ These are build instructions for a manual build of Trilinos on Linux machine (te
 Third party libraries (TPLs) are already installed in the SCOREC macihne, so the installation of those will not be covered. For other users, the list of required TPLs could be found [here](https://github.com/RuixiongHu/Bash-cmake-sripcts/blob/master/envRhel7.sh).
 
 # Building Albany on Linux Machine
-## Git clone the correct repo
+## Git clone the most recent stable release of Trilinos
 `git clone https://github.com/trilinos/Trilinos.git`
+`git checkout 48ffeb7` (may vary along time)
 
 ## Create correct enviroment set up script  
 
@@ -40,7 +41,8 @@ Exp:
 
 ## Creating copy of SCOREC core repo
 `cd /[PathToTrilinos]/`  
-`git clone https://github.com/SCOREC/core.git SCOREC`  
+`git clone https://github.com/SCOREC/core.git SCOREC`
+`git checkout bc34e3f`  
 Note that the pumi repo has to be named as SCOREC
 
 ## Cmake and make
